@@ -82,7 +82,8 @@ My current research topics include:
 
 🏆 Selected Honors & Awards
 -
-* 2021, **Young Talent on Science and Technology（国家级高层次青年人才计划）**, from the Chinese Government
+* 2026, **National-level High-caliber Young Talent（国家级高层次青年人才计划）**, from the Chinese Government
+* 2021, **Young Talent on Science and Technology（某领域高层次青年人才计划）**, from the Chinese Government
 * 2022, **Beijing Nova Program-innovation（北京市科技新星-创新新星）**, from the Beijing Municipal Sci&Tech Commission
 * 2024, **Beijing Nova Program-interdiscipline（北京市科技新星-交叉）**, from the Beijing Municipal Sci&Tech Commission
 * 2021, **Beijing CIBR Young Scholar (北脑青年学者)**, from the Beijing Municipal Sci&Tech Commission
