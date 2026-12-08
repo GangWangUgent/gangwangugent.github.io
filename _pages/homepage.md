@@ -6,7 +6,7 @@ redirect_from:
   - /homepage/
 ---
 
-[中] 驻京某中心副研究员，北京脑科学与类脑研究所青年研究员/PI，电子科技大学副研究员，类脑-脑机视觉工程（**NAIVE**）实验室负责人，国家重大科技专项青年科学家。兼任中国神经科学学会青工委委员/类脑智能分会副秘书长、中国计算机学会计算机视觉专委会委员、中国图象图形学会标准委委员等；兼任*Int. J. Adv. Rob. Syst.*副主编；*Cyborg and Bionic Systems*、*JEIT*、*Exploration*、*Innovation Informatics*等国内外期刊编委/青编。获比利时根特大学博士学位，在类脑研究领域主持国家脑计划（国家科技重大专项）、国自然、北自然等国家/省部级课题10余项，以第一/通讯作者在*Nature Communications*、*TPAMI*、*ICML*、*NeurIPS*、*ICCV*等发表论文40余篇，多篇入选ESI高被引，学术专著3部，谷歌被引~2000次。曾获CVPR2023和CVPR2025 Workshop国际竞赛冠军、BNAIC2019、EUSFLAT2017最佳学生论文提名等（均序1）。入选国家级高层次青年人才、北京市科技新星-创新、北京市科技新星-交叉、北脑青年学者等。
+[中] 驻京某中心副研究员，北京脑科学与类脑研究所青年研究员/PI，电子科技大学副研究员，类脑-脑机视觉工程（**NAIVE**）实验室负责人，国家科技重大专项青年科学家。兼任中国神经科学学会青工委委员/类脑智能分会常务委员、中国图象图形学会标准委委员等；兼任*Int. J. Adv. Rob. Syst.*副主编；*Cyborg and Bionic Systems*、*JEIT*、*Exploration*、*Innovation Informatics*等国内外期刊编委/青编。获比利时根特大学博士学位，在类脑研究领域主持国家脑计划（国家科技重大专项）、国自然、北自然等国家/省部级课题10余项，以第一/通讯作者在*Nature Communications*、*TPAMI*、*ICML*、*NeurIPS*、*ICCV*等发表论文40余篇，多篇入选ESI高被引，学术专著3部，谷歌被引~3000次。曾获CVPR2023和CVPR2025 Workshop国际竞赛冠军、BNAIC2019、EUSFLAT2017最佳学生论文提名等（均序1）。入选国家级青年人才、北京市科技新星-创新、北京市科技新星-交叉、北脑青年学者等。
 
 [EN] Following the pioneer [D. Marr](https://en.wikipedia.org/wiki/David_Marr_(neuroscientist))'s theory, I mainly focus on computational vision inspired by *neuroscience*, seeking favorable solutions for *Omni-path visual privitive* and *Complex-scene low-observable vision*. 
 
@@ -35,6 +35,7 @@ My current research topics include:
 * *2026.09*: &nbsp;🎉 1 paper Accepted by **IEEE-TMM** (CCF-A).
 * *2026.07*: &nbsp;🎉 1 paper Accepted by **ECCV** (CCF-B).
 * *2026.03*: &nbsp;🎉 1 paper published in **Applied Soft Computing** (Q1).
+* *2026.03*: &nbsp;🎉 1 paper Accepted by **PLOS Computational Biology** (CCF-B).
 * *2025.10*: &nbsp;🎉 1 paper published in **Nature Communications** (Q1).
 * *2025.10*: &nbsp;🎉 中国电子学会青年年会（中国电子学会主办）学术报告.
 * *2025.09*: &nbsp;🎉 组织中国神经科学大会类脑计算研讨会.
